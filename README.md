@@ -37,3 +37,36 @@ Cybersecurity is important for protecting digital information.
 3. AP News - CIA System
 4. Suntory Official Announcement
 5. Financial Times - WHI Holdings
+
+## What I Did
+1. Created a cybersecurity research project.
+2. Researched five security incidents.
+3. Studied what happened in each incident.
+4. Identified reported root causes.
+5. Suggested prevention methods.
+6. Documented my findings using Markdown.
+7. Used Git to save and upload my project to GitHub.
+
+## How to See My Work
+1. Open my GitHub repository.
+2. Click on README.md.
+3. Read the five security incident summaries.
+4. Review the root causes and prevention methods.
+5. Read the conclusion and references.
+
+## What I Learned
+- I learned about real-world cybersecurity incidents.
+- I understood the importance of Multi-Factor Authentication.
+- I learned how security weaknesses can affect organizations.
+- I understood the importance of cloud security.
+- I learned basic Git commands.
+- I learned how to create a GitHub repository and upload files.
+- I improved my cybersecurity research and documentation skills.
+
+## Tools Used
+- Kali Linux
+- Terminal
+- Git
+- GitHub
+- Markdown
+
